@@ -4,9 +4,10 @@
 
 ## Team Members
 
-- [Insert full name]
-- [Insert full name]
-- [Add or remove entries to match your group]
+- Farhad Alokozai
+- Muhammad Ayyan Abbas Naqvi
+- Chris Binu Abraham
+- Ivan Arudpiragasam
 
 ## Project Goals
 
