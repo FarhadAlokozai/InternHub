@@ -81,7 +81,22 @@ InternHub/
 ├── .gitignore
 └── README.md
 ```
+## Testing and Evaluation
 
+The application was tested locally using HTTP requests to verify its main functionalities.
+
+| Test | Result |
+| --- | --- |
+| Student, employer and administrator login | Pass |
+| Unauthorized access prevention | Pass |
+| Internship browsing and searching | Pass |
+| Student application submission | Pass |
+| Employer application status updates | Pass |
+| Creating, editing and deleting job postings | Pass |
+| Student profile management | Pass |
+| CSRF protection | Pass |
+
+The reported functional tests were completed successfully on November 20, 2026.
 ## Conclusion and Limitations
 
 InternHub demonstrates a complete local internship application workflow, from finding an opportunity to employer review and student status tracking. It is an educational prototype using fictional listings and demo accounts, not a live recruitment service. Future improvements could include résumé uploads, email notifications, verified employers and production deployment security.
