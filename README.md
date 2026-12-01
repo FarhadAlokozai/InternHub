@@ -4,10 +4,10 @@
 
 ## Team Members
 
-- Farhad Alokozai
-- Muhammad Ayyan Abbas Naqvi
-- Chris Binu Abraham
-- Ivan Arudpiragasam
+- Farhad Alokozai - 101011826
+- Muhammad Ayyan Abbas Naqvi - 101021328
+- Chris Binu Abraham - 101019803
+- Ivan Arudpiragasam - 101011012
 
 ## Project Goals
 
